@@ -22,7 +22,7 @@ const PHRASES = [
   [68, 79, 0.36], // Put it under load and watch the M3 heat up and spread.
   [80, 97, 0.38], // To keep it honest, we hide sensors from the model, and it predicts them within about two degrees.
   [98, 108, 0.36], // Or look at the outside, the way a thermal camera would.
-  [109, 114, 0.5], // Thermal Map, free and open source.
+  [109, 114, 0.5], // Thermal Map, free, with source available.
 ];
 const HEAD = 0.05, TAIL = 0.12, END_HOLD = 1.9;
 

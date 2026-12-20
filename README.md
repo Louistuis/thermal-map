@@ -147,4 +147,4 @@ probe/                    the first sensor dumps from this Mac
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE).

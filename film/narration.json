@@ -17,6 +17,6 @@
     "Put it under load, and watch the M3 heat up, and spread.",
     "To keep it honest, we hide sensors from the model, and it predicts them within about two degrees.",
     "Or look at the outside, the way a thermal camera would.",
-    "Thermal Map. Free, and open source."
+    "Thermal Map. Free, with source available."
   ]
 }

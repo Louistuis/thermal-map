@@ -372,7 +372,7 @@ const Card: React.FC<{ len: number; end?: boolean }> = ({ len, end }) => {
         {end && (
           <>
             <div style={{ marginTop: 14 * u, fontSize: 26 * u, fontWeight: 500, color: "rgba(255,255,255,0.55)" }}>Made for MacBook Air 13-inch with M3</div>
-            <div style={{ marginTop: 26 * u, fontSize: 34 * u, fontWeight: 400, color: "rgba(255,255,255,0.78)" }}>Free and open source.</div>
+            <div style={{ marginTop: 26 * u, fontSize: 34 * u, fontWeight: 400, color: "rgba(255,255,255,0.78)" }}>Free, with source available.</div>
             <div style={{ marginTop: 34 * u, fontSize: 26 * u, fontWeight: 500, color: "rgba(161,209,255,0.75)", letterSpacing: 0.2 * u }}>
               github.com/Louistuis/thermal-map
             </div>
